@@ -1,0 +1,238 @@
+{
+  "question": "Sollte das Vetorecht im UN-Sicherheitsrat abgeschafft werden?",
+  "phases": [
+    {
+      "id": "P1",
+      "title": "Einstieg und Position",
+      "short": "Der Ausgangspunkt",
+      "lesson": 1,
+      "duration": "0–10 Min.",
+      "heading": "Eine Mehrheit.\nUnd trotzdem kein Beschluss.",
+      "description": "Bevor wir urteilen, schauen wir auf eine Entscheidung, die Fragen aufwirft.",
+      "task": "Entscheide zunächst für dich. Deine Position darf sich im Verlauf verändern."
+    },
+    {
+      "id": "P2",
+      "title": "Bucharbeit I",
+      "short": "Die Spielregeln",
+      "lesson": 1,
+      "duration": "10–32 Min.",
+      "heading": "Frieden als Ziel.\nMacht als Voraussetzung?",
+      "description": "Erschließt an den Buchseiten, wie die UN aufgebaut ist und welche Rolle der Sicherheitsrat übernimmt.",
+      "task": "Lies S. 468–469 zunächst selbst. Vergleicht anschließend eure Ergebnisse in der Gruppe."
+    },
+    {
+      "id": "P3",
+      "title": "Sicherheitsrat",
+      "short": "Am Verhandlungstisch",
+      "lesson": 1,
+      "duration": "32–56 Min.",
+      "heading": "Ihr habt eine Stimme.\nUnd Verantwortung.",
+      "description": "Verhandelt über Maßnahmen im fiktiven Staat Noria. Welche Lösung findet Unterstützung?",
+      "task": "Vertretet eure Modellrolle, sucht einen Kompromiss und gebt eine gemeinsame Delegationsstimme ab."
+    },
+    {
+      "id": "P4",
+      "title": "Auswertung",
+      "short": "Was hat sich verändert?",
+      "lesson": 1,
+      "duration": "56–75 Min.",
+      "heading": "Ein Beschluss\nist erst der Anfang.",
+      "description": "Legt eure Rollen ab. Prüft, was die Abstimmungsregel verändert hat und was sie nicht lösen kann.",
+      "task": "Haltet Beobachtungen fest und entwickelt ein vorläufiges persönliches Urteil."
+    },
+    {
+      "id": "P5",
+      "title": "Wiederabruf und Theorie",
+      "short": "Zwei Erklärungsansätze",
+      "lesson": 2,
+      "duration": "0–13 Min.",
+      "heading": "Macht verstehen.\nKooperation erklären.",
+      "description": "Ruft euer Wissen ab und betrachtet die Simulation mit Realismus und Institutionalismus.",
+      "task": "Beginne ohne Unterlagen. Wende anschließend beide Erklärungsansätze auf eure Beobachtungen an."
+    },
+    {
+      "id": "P6",
+      "title": "Bucharbeit II und Reformen",
+      "short": "Die Reformwerkstatt",
+      "lesson": 2,
+      "duration": "13–35 Min.",
+      "heading": "Eine bessere Regel.\nAber welche?",
+      "description": "Untersucht Reformbedarf, Vorschläge und Hürden anhand von S. 484–485.",
+      "task": "Belegt eure Aussagen am Buch und prüft einen Reformvorschlag anhand der Urteilskriterien."
+    },
+    {
+      "id": "P7",
+      "title": "Diskussion und Urteil",
+      "short": "Deine Entscheidung",
+      "lesson": 2,
+      "duration": "35–58 Min.",
+      "heading": "Jetzt zählt\ndeine Begründung.",
+      "description": "Wägt Argumente ab und beantwortet die Problemfrage in einem eigenen, materialgestützten Urteil.",
+      "task": "Nutze mindestens zwei Kriterien, zwei Material- oder Fallbezüge und einen gewichtigen Einwand."
+    },
+    {
+      "id": "P8",
+      "title": "Abschluss und Feedback",
+      "short": "Was bleibt?",
+      "lesson": 2,
+      "duration": "58–60 Min.",
+      "heading": "Was du mitnimmst.\nWas wir besser machen.",
+      "description": "Sichere deine Ergebnisse und gib Rückmeldung zur gemeinsamen Unterrichtsarbeit.",
+      "task": "Bewerte die sieben Bereiche und nenne einen konkreten Verbesserungsvorschlag."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "effectiveness",
+      "name": "Wirksamkeit",
+      "question": "Erleichtert die Regel angemessene Entscheidungen und deren Umsetzung?",
+      "detail": "Ein angenommener Beschluss ist noch kein erfolgreicher Schutz der Bevölkerung."
+    },
+    {
+      "id": "legitimacy",
+      "name": "Legitimität",
+      "question": "Ist die Verteilung der Entscheidungsrechte gerechtfertigt?",
+      "detail": "Berücksichtigt Gleichheit, Repräsentation und die Perspektive betroffener Menschen."
+    },
+    {
+      "id": "feasibility",
+      "name": "Durchsetzbarkeit",
+      "question": "Welche rechtlichen Schritte und welche politische Zustimmung braucht die Reform?",
+      "detail": "Unterscheidet einen wünschenswerten Vorschlag von seiner Realisierung."
+    },
+    {
+      "id": "stability",
+      "name": "Stabilität",
+      "question": "Welche Folgen hat die Regel für Kooperation, Akzeptanz und Eskalationsrisiken?",
+      "detail": "Prüft auch, ob mächtige Staaten Entscheidungen mittragen würden."
+    }
+  ],
+  "bookTasks": {
+    "book1": [
+      {
+        "key": "goals",
+        "title": "01 / Herausarbeiten",
+        "label": "Drei Ziele der UN",
+        "prompt": "Formuliert drei Ziele in eigenen Worten. Nennt jeweils den zugehörigen Artikel oder Abschnitt.",
+        "placeholder": "Ziel · eigene Erklärung · Artikel/Abschnitt"
+      },
+      {
+        "key": "compare",
+        "title": "02 / Vergleichen",
+        "label": "Zwei Organe im Vergleich",
+        "prompt": "Vergleicht Sicherheitsrat und Generalversammlung hinsichtlich Mitgliedschaft und Aufgaben.",
+        "placeholder": "Sicherheitsrat: …\nGeneralversammlung: …"
+      },
+      {
+        "key": "tension",
+        "title": "03 / Erläutern",
+        "label": "Gleichheit und Sonderrechte",
+        "prompt": "Erläutert das Spannungsverhältnis zwischen souveräner Gleichheit und den besonderen Befugnissen der fünf ständigen Mitglieder. Belegt eure Erklärung mit beiden Seiten.",
+        "placeholder": "Spannungsverhältnis …\nMaterialbeleg …"
+      }
+    ],
+    "book2": [
+      {
+        "key": "reasons",
+        "title": "01 / Herausarbeiten",
+        "label": "Warum reformieren?",
+        "prompt": "Arbeitet zwei Reformgründe heraus. Unterscheidet Entscheidungsfähigkeit und Repräsentation und nennt Materialbelege.",
+        "placeholder": "Problem · Kategorie · Materialbeleg"
+      },
+      {
+        "key": "procedure",
+        "title": "02 / Erklären",
+        "label": "Der Weg zur Chartaänderung",
+        "prompt": "Erklärt anhand von M16 die zwei Schritte einer Chartaänderung. Welche Rolle spielen die fünf ständigen Mitglieder?",
+        "placeholder": "Erster Schritt …\nZweiter Schritt …\nBesondere Hürde …"
+      },
+      {
+        "key": "assessment",
+        "title": "03 / Beurteilen",
+        "label": "Was würde die Abschaffung lösen?",
+        "prompt": "Beurteilt, welche Probleme aus M15/M17b eine Abschaffung des Vetos lösen könnte und welche bestehen blieben. Nutzt mindestens zwei Kriterien und einen gewichtigen Einwand.",
+        "placeholder": "Kriterium 1 …\nKriterium 2 …\nEinwand und Gewichtung …"
+      }
+    ]
+  },
+  "firstLesson": [
+    [
+      0,
+      10,
+      "P1"
+    ],
+    [
+      10,
+      25,
+      "P2 Bucharbeit"
+    ],
+    [
+      25,
+      32,
+      "P2 Sicherung"
+    ],
+    [
+      32,
+      37,
+      "P3 Rollen"
+    ],
+    [
+      37,
+      56,
+      "P3 Simulation"
+    ],
+    [
+      56,
+      69,
+      "P4 Auswertung"
+    ],
+    [
+      69,
+      75,
+      "P4 Zwischenfazit"
+    ]
+  ],
+  "secondLesson": [
+    [
+      0,
+      5,
+      "P5 Wiederabruf"
+    ],
+    [
+      5,
+      13,
+      "P5 Theorie"
+    ],
+    [
+      13,
+      30,
+      "P6 Bucharbeit"
+    ],
+    [
+      30,
+      35,
+      "P6 Sicherung"
+    ],
+    [
+      35,
+      46,
+      "P7 Diskussion"
+    ],
+    [
+      46,
+      54,
+      "P7 Urteil"
+    ],
+    [
+      54,
+      58,
+      "P7 Vergleich"
+    ],
+    [
+      58,
+      60,
+      "P8"
+    ]
+  ]
+}

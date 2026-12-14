@@ -1,0 +1,15 @@
+{
+  "name": "politik-veto-labor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Moderiertes Unterrichtslabor zur Reform des UN-Sicherheitsrats",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "node --check server.mjs && node --check public/app.js && node --check public/content.mjs"
+  },
+  "dependencies": { "qrcode": "1.5.4" }
+}
