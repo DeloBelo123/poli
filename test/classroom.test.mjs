@@ -79,6 +79,14 @@ test('vollständiger Unterrichtsablauf mit 18 Lernenden, Schutz privater Antwort
     assert.equal(JSON.stringify(exported).includes(student), false);
     assert.ok(exported.participants[0].answers.judgement.text.includes('Testurteil'));
   });
+  await t.test('anonymer Beitritt ohne Name und Gruppe, Gruppe später wählen', async () => {
+    const anon = await request(path + '/join', 'POST', {});
+    assert.equal(anon.status, 201);
+    assert.match(anon.data.snapshot.me.name, /^Anonym \d{3}$/);
+    assert.equal(anon.data.snapshot.me.groupId, null);
+    const grouped = await request(path + '/group', 'POST', { groupId: 'usa' }, anon.data.token);
+    assert.equal(grouped.status, 200); assert.equal(grouped.data.me.groupId, 'usa');
+  });
   await t.test('Daten nach erneutem Laden des Servers vorhanden; Originalseiten erreichbar', async () => {
     const saved = JSON.parse(readFileSync(join(process.env.POLITIK_DATA_DIR, 'rooms.json'), 'utf8'));
     assert.equal(saved[room.code].participants[people[0].participantId].answers.initial.position, 'limit');

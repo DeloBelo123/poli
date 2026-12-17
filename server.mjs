@@ -159,8 +159,7 @@ export const server = http.createServer(async (req, res) => {
       const access = auth(room, token);
       if (action === 'join' && req.method === 'POST') {
         const input = await body(req);
-        const name = text(input.name, 32);
-        if (!name) return json(res, 400, { error: 'Bitte wähle einen Anzeigenamen oder ein Kürzel.' });
+        const name = text(input.name, 32) || `Anonym ${100 + Math.floor(Math.random() * 900)}`;
         if (Object.keys(room.participants).length >= 100) return json(res, 409, { error: 'Dieser Kursraum ist voll.' });
         const groupId = groupExists(input.groupId) ? input.groupId : null;
         const id = randomBytes(8).toString('hex');
@@ -211,7 +210,7 @@ export const server = http.createServer(async (req, res) => {
       if (action === 'group' && req.method === 'POST') {
         const person = requireParticipant(access); const input = await body(req);
         if (!groupExists(input.groupId)) return json(res, 400, { error: 'Bitte wähle eine der fünf Gruppen.' });
-        if (room.phase === 2) return json(res, 409, { error: 'Während der Simulation bleibt die Delegationszuordnung bestehen.' });
+        if (room.phase === 2 && person.groupId) return json(res, 409, { error: 'Während der Simulation bleibt die Delegationszuordnung bestehen.' });
         person.groupId = input.groupId; publish(room); return json(res, 200, snapshot(room, access));
       }
       if (action === 'answer' && req.method === 'POST') {
