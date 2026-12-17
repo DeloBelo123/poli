@@ -70,16 +70,6 @@
       "heading": "Jetzt zählt\ndeine Begründung.",
       "description": "Wägt Argumente ab und beantwortet die Problemfrage in einem eigenen, materialgestützten Urteil.",
       "task": "Nutze mindestens zwei Kriterien, zwei Material- oder Fallbezüge und einen gewichtigen Einwand."
-    },
-    {
-      "id": "P8",
-      "title": "Abschluss und Feedback",
-      "short": "Was bleibt?",
-      "lesson": 2,
-      "duration": "58–60 Min.",
-      "heading": "Was du mitnimmst.\nWas wir besser machen.",
-      "description": "Sichere deine Ergebnisse und gib Rückmeldung zur gemeinsamen Unterrichtsarbeit.",
-      "task": "Bewerte die sieben Bereiche und nenne einen konkreten Verbesserungsvorschlag."
     }
   ],
   "criteria": [
@@ -228,11 +218,6 @@
       54,
       58,
       "P7 Vergleich"
-    ],
-    [
-      58,
-      60,
-      "P8"
     ]
   ]
 }

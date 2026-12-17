@@ -66,7 +66,7 @@ test('vollständiger Unterrichtsablauf mit 18 Lernenden, Schutz privater Antwort
     assert.equal((await request(path)).data.council.submitted, 0);
     assert.equal((await request(path + '/vote', 'POST', { round: 1, choice: 'yes' }, student)).status, 400);
   });
-  await t.test('Urteil, Feedback, Export und Pausenzustand', async () => {
+  await t.test('Urteil, Export und Pausenzustand', async () => {
     await patch({ phase: 6, paused: true });
     const answer = { kind: 'judgement', data: { position: 'limit', text: 'Ein begründetes Testurteil mit Hinweis auf Wirksamkeit, Legitimität und den Reformweg nach Artikel 108.' } };
     assert.equal((await request(path + '/answer', 'POST', answer, student)).status, 409);
@@ -78,9 +78,6 @@ test('vollständiger Unterrichtsablauf mit 18 Lernenden, Schutz privater Antwort
     assert.equal(JSON.stringify(exported).includes(room.teacherKey), false);
     assert.equal(JSON.stringify(exported).includes(student), false);
     assert.ok(exported.participants[0].answers.judgement.text.includes('Testurteil'));
-    await patch({ phase: 7 });
-    const feedback = { entry: '5', structure: '4', learning: '5', discussion: '4', judgement: '5', handout: 'skip', delivery: '4', comment: 'Test.' };
-    assert.equal((await request(path + '/answer', 'POST', { kind: 'feedback', data: feedback }, student)).status, 200);
   });
   await t.test('Daten nach erneutem Laden des Servers vorhanden; Originalseiten erreichbar', async () => {
     const saved = JSON.parse(readFileSync(join(process.env.POLITIK_DATA_DIR, 'rooms.json'), 'utf8'));
@@ -89,7 +86,7 @@ test('vollständiger Unterrichtsablauf mit 18 Lernenden, Schutz privater Antwort
     restored.server.listen(0, '127.0.0.1'); await once(restored.server, 'listening');
     const res = await fetch(`http://127.0.0.1:${restored.server.address().port}${path}`, { headers: { Authorization: `Bearer ${student}` } });
     const snap = await res.json();
-    assert.equal(snap.phase, 7); assert.equal(snap.me.answers.initial.position, 'limit'); assert.ok(snap.me.answers.judgement.text.includes('Testurteil'));
+    assert.equal(snap.phase, 6); assert.equal(snap.me.answers.initial.position, 'limit'); assert.ok(snap.me.answers.judgement.text.includes('Testurteil'));
     await new Promise(resolve => { restored.server.closeAllConnections(); restored.server.close(resolve); });
     for (const page of [468, 469, 484, 485]) { const image = await fetch(`${base}/assets/book/${page}.jpg`); assert.equal(image.status, 200); assert.equal(image.headers.get('content-type'), 'image/jpeg'); }
     const qr = await fetch(base + '/api/qr?url=' + encodeURIComponent(base + '/?room=' + room.code));

@@ -12,8 +12,7 @@ export const PHASES = [
   { id: 'P4', title: 'Auswertung', short: 'Was hat sich verändert?', lesson: 1, duration: '56–75 Min.', heading: 'Ein Beschluss\nist erst der Anfang.', description: 'Legt eure Rollen ab. Prüft, was die Abstimmungsregel verändert hat und was sie nicht lösen kann.', task: 'Haltet Beobachtungen fest und entwickelt ein vorläufiges persönliches Urteil.' },
   { id: 'P5', title: 'Wiederabruf und Theorie', short: 'Zwei Erklärungsansätze', lesson: 2, duration: '0–13 Min.', heading: 'Macht verstehen.\nKooperation erklären.', description: 'Ruft euer Wissen ab und betrachtet die Simulation mit Realismus und Institutionalismus.', task: 'Beginne ohne Unterlagen. Wende anschließend beide Erklärungsansätze auf eure Beobachtungen an.' },
   { id: 'P6', title: 'Bucharbeit II und Reformen', short: 'Die Reformwerkstatt', lesson: 2, duration: '13–35 Min.', heading: 'Eine bessere Regel.\nAber welche?', description: 'Untersucht Reformbedarf, Vorschläge und Hürden anhand von S. 484–485.', task: 'Belegt eure Aussagen am Buch und prüft einen Reformvorschlag anhand der Urteilskriterien.' },
-  { id: 'P7', title: 'Diskussion und Urteil', short: 'Deine Entscheidung', lesson: 2, duration: '35–58 Min.', heading: 'Jetzt zählt\ndeine Begründung.', description: 'Wägt Argumente ab und beantwortet die Problemfrage in einem eigenen, materialgestützten Urteil.', task: 'Nutze mindestens zwei Kriterien, zwei Material- oder Fallbezüge und einen gewichtigen Einwand.' },
-  { id: 'P8', title: 'Abschluss und Feedback', short: 'Was bleibt?', lesson: 2, duration: '58–60 Min.', heading: 'Was du mitnimmst.\nWas wir besser machen.', description: 'Sichere deine Ergebnisse und gib Rückmeldung zur gemeinsamen Unterrichtsarbeit.', task: 'Bewerte die sieben Bereiche und nenne einen konkreten Verbesserungsvorschlag.' }
+  { id: 'P7', title: 'Diskussion und Urteil', short: 'Deine Entscheidung', lesson: 2, duration: '35–58 Min.', heading: 'Jetzt zählt\ndeine Begründung.', description: 'Wägt Argumente ab und beantwortet die Problemfrage in einem eigenen, materialgestützten Urteil.', task: 'Nutze mindestens zwei Kriterien, zwei Material- oder Fallbezüge und einen gewichtigen Einwand.' }
 ];
 export const GROUPS = [
   { id: 'china', name: 'China', code: 'CHN', letter: 'A', flag: '🇨🇳' },
@@ -69,15 +68,6 @@ export const REFORMS = [
   { id: 'abolish', title: 'Veto abschaffen', type: 'Chartaänderung', text: 'Sachentscheidungen kommen ohne besonderes Blockaderecht einzelner Staaten zustande.', opportunity: 'Mehrheitsentscheidungen können erleichtert werden.', challenge: 'Akzeptanz und Umsetzung gegen den Willen mächtiger Staaten bleiben zu prüfen.', route: 'Änderung der UN-Charta nach Art. 108; eine neue Abstimmungsregel muss festgelegt werden.' },
   { id: 'legal', title: 'Veto rechtlich begrenzen', type: 'Reformvorschlag', text: 'Ein genau festgelegter Ausnahmebereich schränkt die Nutzung des Vetos rechtlich ein.', opportunity: 'Könnte ausgewählte Blockaden verhindern und die Bindung der Großmächte teilweise erhalten.', challenge: 'Wer stellt verbindlich fest, dass ein Ausnahmefall vorliegt?', route: 'Bei Änderung der Charta-Regel ebenfalls Art. 108.' },
   { id: 'voluntary', title: 'Freiwillig verzichten', type: 'Politische Selbstverpflichtung', text: 'Vetomächte verpflichten sich politisch zur Zurückhaltung bei Massenverbrechen.', opportunity: 'Politische Veränderung ohne Änderung des Wortlauts der Charta möglich.', challenge: 'Die Verlässlichkeit einer freiwilligen Verpflichtung im Konfliktfall ist offen.', route: 'Freiwillige politische Zusage; der Verzicht ist keine rechtliche Abschaffung. Bezug: französisch-mexikanische Initiative.' }
-];
-export const RUBRIC = [
-  ['entry', 'Einstieg', 'Der Einstieg hat mich neugierig gemacht und die Problemfrage wurde klar.'],
-  ['structure', 'Aufbau', 'Ich wusste, wie die einzelnen Phasen zur Problemfrage beitragen.'],
-  ['learning', 'Erarbeitung', 'Ich konnte die Materialien verstehen und habe fachlich dazugelernt.'],
-  ['discussion', 'Diskussion', 'Ich konnte mich beteiligen und hatte Argumente zur Verfügung.'],
-  ['judgement', 'Urteil', 'Ich kann jetzt ein eigenes begründetes Urteil formulieren.'],
-  ['handout', 'Handout', 'Die Lernübersicht hilft mir beim späteren Weiterlernen.'],
-  ['delivery', 'Durchführung', 'Die Gruppe hat verständlich und gut organisiert durch die Stunden geführt.']
 ];
 export const SOURCES = [
   ['UN · Abstimmungsregeln', 'https://main.un.org/securitycouncil/en/content/voting-system'],

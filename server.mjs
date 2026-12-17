@@ -5,7 +5,7 @@ import { dirname, join, extname, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { networkInterfaces } from 'node:os';
 import QRCode from 'qrcode';
-import { PHASES, GROUPS, POSITIONS, RUBRIC } from './public/content.mjs';
+import { PHASES, GROUPS, POSITIONS } from './public/content.mjs';
 import { evaluateCouncil } from './lib/voting.mjs';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
@@ -33,7 +33,7 @@ function newRoom(demo = false) {
   do { code = Array.from(randomBytes(6), b => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[b % 31]).join(''); } while (rooms[code]);
   const room = {
     code, teacherKey: secret(), createdAt: Date.now(), updatedAt: Date.now(), demo,
-    phase: 0, unlocked: demo ? 7 : 0, round: 1, paused: false,
+    phase: 0, unlocked: demo ? PHASES.length - 1 : 0, round: 1, paused: false,
     reveals: { initial: false, book1: false, council: false, book2: false, final: false },
     timer: { endsAt: null, remaining: 0, running: false },
     resolution: '', spotlight: null, participants: {}, groups: Object.fromEntries(GROUPS.map(g => [g.id, { answers: {}, votes: {} }]))
@@ -97,7 +97,7 @@ function snapshot(room, access = {}) {
     teacher: teacher ? {
       participants: allSubmitted.map(p => ({ id: p.id, name: p.name, groupId: p.groupId, submitted: Object.keys(p.answers) })),
       groupAnswers: Object.fromEntries(GROUPS.map(g => [g.id, room.groups[g.id].answers])),
-      progress: Object.fromEntries(['initial', 'interim', 'retrieval', 'theory', 'judgement', 'feedback'].map(k => [k, allSubmitted.filter(p => p.answers[k]).length]))
+      progress: Object.fromEntries(['initial', 'interim', 'retrieval', 'theory', 'judgement'].map(k => [k, allSubmitted.filter(p => p.answers[k]).length]))
     } : null
   };
 }
@@ -117,7 +117,7 @@ async function body(req) {
   try { return data ? JSON.parse(data) : {}; } catch { throw Object.assign(new Error('Ungültige Eingabe.'), { status: 400 }); }
 }
 function json(res, code, payload) { res.writeHead(code, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }); res.end(JSON.stringify(payload)); }
-const phaseForAnswer = { initial: 0, book1: 1, interim: 3, retrieval: 4, theory: 4, book2: 5, reform: 5, judgement: 6, feedback: 7 };
+const phaseForAnswer = { initial: 0, book1: 1, interim: 3, retrieval: 4, theory: 4, book2: 5, reform: 5, judgement: 6 };
 const limits = new Map();
 function rateLimit(req) {
   const ip = req.socket.remoteAddress;
@@ -225,7 +225,6 @@ export const server = http.createServer(async (req, res) => {
         if (['initial', 'judgement'].includes(input.kind) && !positionExists(data.position)) return json(res, 400, { error: 'Bitte wähle deine Position.' });
         if (input.kind === 'initial' && !data.reason) return json(res, 400, { error: 'Bitte begründe deine erste Position kurz.' });
         if (input.kind === 'judgement' && !data.text) return json(res, 400, { error: 'Bitte formuliere dein Schlussurteil.' });
-        if (input.kind === 'feedback' && RUBRIC.some(([key]) => !['1', '2', '3', '4', '5', 'skip'].includes(data[key]))) return json(res, 400, { error: 'Bitte bewerte alle Bereiche oder wähle „Noch nicht beurteilbar“.' });
         if (['book1', 'book2', 'reform'].includes(input.kind)) {
           if (!person.groupId) return json(res, 400, { error: 'Bitte wähle zuerst deine Gruppe.' });
           room.groups[person.groupId].answers[input.kind] = { ...data, updatedAt: Date.now() };

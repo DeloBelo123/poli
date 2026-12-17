@@ -24,7 +24,7 @@ Danach **http://localhost:4173** öffnen. Auf diesem Mac kann auch `Starten.comm
 7. Mit **Steuerung** den Timer bedienen und den Arbeitsstand prüfen. **Gesprächspause** pausiert alle Abgaben.
 8. Eine separat erstellte Präsentation kann daneben verwendet werden; die Moderation schaltet die passenden App-Phasen bewusst frei. Der QR-Code in der Moderationsleiste (**QR anzeigen**) kann jederzeit erneut an die Tafel gebeamt werden.
 9. In P7 schreiben die Lernenden ihr persönliches Urteil. Die Anfangs- und Schlussverteilungen können anonym gemeinsam verglichen werden.
-10. In P8 Feedback abgeben und die Lernübersicht öffnen. Über den Druckdialog kann die Übersicht als PDF gespeichert werden. Das separat in OpenDesign erstellte Handout kann zusätzlich verwendet werden.
+10. Am Ende von P7 öffnen die Lernenden ihre Lernübersicht. Über den Druckdialog kann die Übersicht als PDF gespeichert werden. Das separat in OpenDesign erstellte Handout kann zusätzlich verwendet werden.
 
 **Demo:** „Das Labor erkunden“ legt einen klar gekennzeichneten Demoraum mit 18 Beispielteilnehmenden und einer Modellabstimmung an. Die Demo öffnet alle Phasen für die Vorschau. Für den Unterricht einen neuen echten Kursraum erstellen.
 
@@ -33,7 +33,7 @@ Danach **http://localhost:4173** öffnen. Auf diesem Mac kann auch `Starten.comm
 - Räume, Gruppenantworten und persönliche Abgaben werden in `.data/rooms.json` gespeichert und nach einem Neustart wieder geladen.
 - Der Moderationszugang und der jeweilige Lernendenzugang liegen im lokalen Browserspeicher. Zum Fortsetzen denselben Browser verwenden. Ein Einladungslink verleiht keine Moderationsrechte.
 - Unabgegebene Textentwürfe bleiben zusätzlich auf dem jeweiligen Gerät gespeichert.
-- Der Kursdatenexport ist der Moderation vorbehalten. Er enthält Antworten und Feedback, aber keine Zugangsschlüssel.
+- Der Kursdatenexport ist der Moderation vorbehalten. Er enthält Antworten, aber keine Zugangsschlüssel.
 - Diese erste Fassung ist für die lokale Nutzung vorbereitet. Es gibt keine Cloud-Anmeldung und kein externes Backend.
 
 ## Unterrichtsphasen
@@ -47,7 +47,6 @@ Danach **http://localhost:4173** öffnen. Auf diesem Mac kann auch `Starten.comm
 | P5 | Wiederabruf und Theorie | Einheit 2, 0–13 |
 | P6 | Bucharbeit II, S. 484–485, Reformen | 13–35 |
 | P7 | Diskussion und Urteil | 35–58 |
-| P8 | Abschluss und Feedback | 58–60 |
 
 Die fünf Lernendengruppen sind nicht an eine feste Personenzahl gebunden. Die zehn gewählten Ratssitze werden transparent mit sieben Ja-, zwei Nein-Stimmen und einer Enthaltung modelliert. Die Rolleninteressen und Noria sind ausdrücklich fiktive didaktische Annahmen.
 

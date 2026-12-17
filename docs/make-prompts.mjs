@@ -46,7 +46,6 @@ STUNDE 2: GENAU 60 MINUTEN
 35–46: Reformvorschläge diskutieren.
 46–54: Individuelles Schlussurteil schreiben.
 54–58: Anfangs- und Schlussposition vergleichen.
-58–60: Feedback.
 
 BUCHARBEIT I: BEIGEFÜGTE ORIGINALSEITEN 468–469
 Lesefokus: S. 468 Ziele und Grundsätze; S. 469 Sicherheitsrat und Generalversammlung.
@@ -165,5 +164,5 @@ Erstelle nun beide Fassungen vollständig.
 mkdirSync(join(root, 'docs'), { recursive: true });
 writeFileSync(join(root, 'docs', '01-prompt-praesentation.txt'), first);
 writeFileSync(join(root, 'docs', '02-prompt-handout.txt'), second);
-writeFileSync(join(root, 'docs', 'unterrichtsvertrag.json'), JSON.stringify({ question: QUESTION, phases: PHASES, criteria: CRITERIA, bookTasks: TASKS, firstLesson: [[0,10,'P1'],[10,25,'P2 Bucharbeit'],[25,32,'P2 Sicherung'],[32,37,'P3 Rollen'],[37,56,'P3 Simulation'],[56,69,'P4 Auswertung'],[69,75,'P4 Zwischenfazit']], secondLesson:[[0,5,'P5 Wiederabruf'],[5,13,'P5 Theorie'],[13,30,'P6 Bucharbeit'],[30,35,'P6 Sicherung'],[35,46,'P7 Diskussion'],[46,54,'P7 Urteil'],[54,58,'P7 Vergleich'],[58,60,'P8']] }, null, 2));
+writeFileSync(join(root, 'docs', 'unterrichtsvertrag.json'), JSON.stringify({ question: QUESTION, phases: PHASES, criteria: CRITERIA, bookTasks: TASKS, firstLesson: [[0,10,'P1'],[10,25,'P2 Bucharbeit'],[25,32,'P2 Sicherung'],[32,37,'P3 Rollen'],[37,56,'P3 Simulation'],[56,69,'P4 Auswertung'],[69,75,'P4 Zwischenfazit']], secondLesson:[[0,5,'P5 Wiederabruf'],[5,13,'P5 Theorie'],[13,30,'P6 Bucharbeit'],[30,35,'P6 Sicherung'],[35,46,'P7 Diskussion'],[46,54,'P7 Urteil'],[54,58,'P7 Vergleich']] }, null, 2));
 console.log('OpenDesign-Prompts und gemeinsamer Unterrichtsvertrag geschrieben.');
