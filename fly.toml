@@ -8,6 +8,7 @@ primary_region = 'fra'
 
 [env]
   PORT = "8080"
+  POLITIK_DATA_DIR = "/data"
 
 [build]
 [http_service]
@@ -17,6 +18,10 @@ primary_region = 'fra'
   auto_start_machines = true
   min_machines_running = 0
   processes = ['app']
+
+[[mounts]]
+  source = 'poli_data'
+  destination = '/data'
 
 [[vm]]
   memory = '256mb'
