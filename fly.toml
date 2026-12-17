@@ -4,7 +4,10 @@
 #
 
 app = 'poli'
-primary_region = 'iad'
+primary_region = 'fra'
+
+[env]
+  PORT = "8080"
 
 [build]
 [http_service]
